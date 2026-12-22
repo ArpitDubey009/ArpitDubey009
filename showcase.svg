@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="6D Quantum WebGL Scroll Experience">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090d"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="btn" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="220" rx="18" fill="url(#bg)"/>
+
+  <!-- Animated quantum interference rings -->
+  <g fill="none" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1.5">
+    <circle cx="220" cy="110" r="60">
+      <animate attributeName="r" values="40;140;40" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.45;0.05;0.45" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="680" cy="110" r="60" stroke="#818cf8">
+      <animate attributeName="r" values="140;40;140" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.05;0.45;0.05" dur="6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Light glassy card -->
+  <rect x="44" y="28" width="812" height="164" rx="18" fill="url(#glass)" stroke="#ffffff" stroke-opacity="0.38" stroke-width="1.2"/>
+
+  <text x="80" y="72" fill="#7dd3fc" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" letter-spacing="2.5">6D QUANTUM WEBGL + GSAP SCROLL EXPERIENCE</text>
+  <text x="80" y="112" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="800">Arpit Dubey — Interactive Portfolio</text>
+  <text x="80" y="144" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="15">Three.js WebGL Shaders • 6DoF Motion • 906-Frame Scroll Sequence</text>
+
+  <!-- Launch CTA pill -->
+  <rect x="626" y="84" width="196" height="48" rx="24" fill="url(#btn)"/>
+  <text x="724" y="113" text-anchor="middle" fill="#07090d" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="800">Launch Live 6D →</text>
+</svg>
