@@ -13,14 +13,6 @@
 [![Email](https://img.shields.io/badge/Email-Get_in_touch-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arpit391999@gmail.com)
 [![Profile Views](https://komarev.com/ghpvc/?username=ArpitDubey009&label=Profile+Views&color=6366f1&style=for-the-badge)](https://github.com/ArpitDubey009)
 
-<br/><br/>
-
-<a href="https://arpitdubey009.github.io/ArpitDubey009/">
-  <img src="preview.gif" width="100%" alt="6D Quantum WebGL Scroll Experience — Click to launch live" />
-</a>
-
-<sub>✨ Click the preview above to launch the interactive 6D Quantum WebGL + GSAP Scroll Experience</sub>
-
 </div>
 
 ---
